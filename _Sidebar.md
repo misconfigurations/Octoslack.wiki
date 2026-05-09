@@ -1,7 +1,5 @@
 # 📰 Quick Menu
-***
-##📖 General
-***
 
-##🔧Monitoring setup guides
-***
+## 📖 General
+
+## 🔧Monitoring setup guides
