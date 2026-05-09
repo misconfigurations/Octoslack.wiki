@@ -1,3 +1,0 @@
-##📖 General
-
-##🔧Monitoring setup guides
