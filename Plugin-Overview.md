@@ -55,38 +55,38 @@ An OctoPrint plugin for monitoring your printer and prints via Slack, Mattermost
 # Slack/Mattermost Examples #
 
 > ### Print Started ###
-> ![Print started example](/screenshots/Octoslack-PrintStarted.png?raw=true)
+> ![Print started example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-PrintStarted.png?raw=true)
 > ###### Left = Slack  /  Right = Mattermost ######
 
 > ### Print Progress ###
-> ![Print progress example](/screenshots/Octoslack-PrintProgress.png?raw=true)
+> ![Print progress example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-PrintProgress.png?raw=true)
 > ###### Left = Slack  /  Right = Mattermost ######
 
 > ### Print Finished ###
-> ![Print finished example](/screenshots/Octoslack-PrintFinished.png?raw=true)
+> ![Print finished example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-PrintFinished.png?raw=true)
 > ###### Left = Slack  /  Right = Mattermost ######
 
 # Pushbullet Example #
 
 > ### Print Started ###
-> ![Pushbullet - Print started example](/screenshots/Octoslack-Pushbullet-PrintStarted.png?raw=true)
+> ![Pushbullet - Print started example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-Pushbullet-PrintStarted.png?raw=true)
 
 # Pushover Example #
 
 > ### Print Started ###
-> ![Pushover - Print started example](/screenshots/Octoslack-Pushover-PrintStarted.png?raw=true)
+> ![Pushover - Print started example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-Pushover-PrintStarted.png?raw=true)
 
 # Rocket.Chat Example #
 
 > ### Print Started ###
-> ![Rocket.Chat - Print started example](/screenshots/Octoslack-RocketChat-PrintStarted.png?raw=true)
+> ![Rocket.Chat - Print started example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-RocketChat-PrintStarted.png?raw=true)
 
 # Matrix/Element Example #
 
 > ### Print Started ###
-> ![Matrix/Element - Print started example](/screenshots/Octoslack-Matrix-PrintStarted.png?raw=true)
+> ![Matrix/Element - Print started example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-Matrix-PrintStarted.png?raw=true)
 
 # G-code event & System command Example #
 
 > ### G-code event & System command ###
-> ![G-code event & System command Example](/screenshots/Octoslack-GcodeEventCommand.png?raw=true)
+> ![G-code event & System command Example](https://github.com/misconfigurations/Octoslack/blob/master/screenshots/Octoslack-GcodeEventCommand.png?raw=true)
