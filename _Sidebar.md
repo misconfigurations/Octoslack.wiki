@@ -1,7 +1,7 @@
 # 📰 Quick Menu
 
 ## 📖 General
-* [Plugin Overview](https://github.com/misconfigurations/Octoslack/wiki/Plugin-Overview)
+* [Plugin Overview](https://github.com/misconfigurations/Octoslack/wiki/Home)
 
 ## 🔧Monitoring setup guides
 * [Discord](https://github.com/misconfigurations/Octoslack/wiki/Discord)
